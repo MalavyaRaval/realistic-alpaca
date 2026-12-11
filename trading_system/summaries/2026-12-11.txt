@@ -1,0 +1,13 @@
+[2026-12-11T10:06:42.021501+00:00] market_data: {'action': 'closed_orders', 'symbol': 'ABEV', 'count': 2}
+[2026-12-11T10:06:42.052917+00:00] market_data: {'action': 'open_orders', 'count': 0}
+[2026-12-11T10:06:42.093372+00:00] market_data: {'action': 'positions', 'count': 1}
+=== Daily Summary: ABEV on 2026-12-11 ===
+Trades submitted: 0
+Fills: 0
+Realized P/L: 0.00
+Unrealized P/L: -2.00
+Current positions: 1
+  ABEV: qty=10.0, avg_entry=2.88, unrealized_pl=-2.002
+Current stop levels: 0
+Errors: 0
+Risk events: 0
